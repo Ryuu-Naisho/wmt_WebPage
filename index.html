@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilhelm Meir Training | Elite Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #ffffff 0%, #a1a1aa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-black text-white antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-black tracking-tighter uppercase">Wilhelm Meir</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase">
+                <a href="#Home" class="hover:text-zinc-400 transition">Home</a>
+                <a href="#Testimonials" class="hover:text-zinc-400 transition">Testimonials</a>
+                <a href="#Contact" class="hover:text-zinc-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="Home" class="min-h-screen flex items-center justify-center pt-20">
+        <div class="max-w-4xl px-6 text-center">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 uppercase tracking-tighter gradient-text">
+                Elite Performance <br>Redefined.
+            </h1>
+            <p class="text-zinc-400 text-lg md:text-xl mb-10 font-light max-w-2xl mx-auto">
+                Tailored training protocols for those who demand excellence. Transform your physiology with precision-based coaching.
+            </p>
+            <a href="#Testimonials" class="bg-white text-black px-10 py-4 font-bold uppercase tracking-widest text-xs hover:bg-zinc-200 transition">
+                View Results
+            </a>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="Testimonials" class="py-32 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-20 text-center">
+                <h2 class="text-4xl font-bold uppercase tracking-widest mb-4">Client Testimonials</h2>
+                <div class="h-1 w-20 bg-white mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-black border border-white/5 p-8 hover:border-white/20 transition group">
+                    <p class="text-zinc-400 italic mb-6">"The attention to detail in the programming is unlike anything I've experienced. Results were visible within weeks."</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-zinc-800 rounded-full"></div>
+                        <span class="font-bold uppercase tracking-wider text-sm">Alex R.</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-black border border-white/5 p-8 hover:border-white/20 transition">
+                    <p class="text-zinc-400 italic mb-6">"Wilhelm's approach is systematic and efficient. No wasted effort, just pure performance gains."</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-zinc-800 rounded-full"></div>
+                        <span class="font-bold uppercase tracking-wider text-sm">Jordan K.</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-black border border-white/5 p-8 hover:border-white/20 transition">
+                    <p class="text-zinc-400 italic mb-6">"If you're looking for an elite level of coaching, this is it. The mobile sync features make tracking seamless."</p>
+                    <div class="flex items-center space-x-4">
+                        <div class="w-10 h-10 bg-zinc-800 rounded-full"></div>
+                        <span class="font-bold uppercase tracking-wider text-sm">Sarah L.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="Contact" class="py-20 border-t border-white/10 text-center">
+        <p class="text-zinc-500 text-sm uppercase tracking-widest">
+            &copy; 2026 Wilhelm Meir Training. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
